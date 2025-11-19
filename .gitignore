@@ -1,0 +1,12 @@
+# Ignorar ambiente virtual e compilação
+venv/
+build/
+dist/
+*.spec
+
+# Ignorar arquivo de senhas e logs
+.env
+*.log
+
+# Ignorar arquivos do Excel (se contiverem dados reais de clientes)
+__pycache__/
