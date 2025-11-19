@@ -40,7 +40,7 @@ Para que a automação funcione corretamente, o computador deve possuir:
 
 O sistema depende de um arquivo Excel habilitado para macros (`.xlsm`).
 
-📥 **[Clique aqui para baixar a Planilha Modelo (Template)](https://github.com/vmontesNT/controle-qualidade/raw/main/BASE_CRM_TEMPLATE.xlsm)**
+📥 **[Clique aqui para baixar a Planilha Modelo (Template)](https://github.com/vmontesNT/controle-qualidade/blob/main/BASE_CRM_TEMPLATE.xlsx)**
 
 > **Nota:** O link acima funcionará assim que você subir o arquivo `BASE_CRM_TEMPLATE.xlsm` para o GitHub.
 
@@ -73,5 +73,5 @@ Siga os passos abaixo para configurar o projeto em sua máquina:
 Abra o terminal (Git Bash ou PowerShell) e execute:
 
 ```bash
-git clone [https://github.com/vmontesNT/controle-qualidade.git](https://github.com/vmontesNT/controle-qualidade.git)
+git clone https://github.com/vmontesNT/controle-qualidade.git
 cd controle-qualidade
